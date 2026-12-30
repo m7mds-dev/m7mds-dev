@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050014,35:190044,70:0047AB,100:00D9FF&height=220&section=header&text=Mohamed&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20BOT%20DEVELOPER%20%7C%20DESIGNER&descSize=15&descAlignY=60"/>
@@ -195,4 +194,3 @@ Smart home web experience.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:190044,100:050014&height=120&section=footer"/>
 
 </div>
-```
