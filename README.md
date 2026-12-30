@@ -1,47 +1,39 @@
- <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080014,50:24105A,100:00C8FF&text=MOHAMED&fontSize=85&fontColor=FFFFFF&stroke=00D9FF&strokeWidth=2&animation=twinkling&desc=THE%20DIGITAL%20CREATOR&descSize=18&descAlignY=72"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=17&duration=2200&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines=%3E+Hello%2C+World!;%3E+Developer+Mode%3A+ON;%3E+Creating+with+AMRIX;%3E+Turning+Ideas+Into+Reality"/>
-
-</div>
-
----
-
 <div align="center">
 
-<a href="https://m7mds-dev.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE-PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=100020"/></a>
-<a href="https://instagram.com/m7mds_dev"><img src="https://img.shields.io/badge/FOLLOW-INSTAGRAM-C026D3?style=for-the-badge&logo=instagram&logoColor=white&labelColor=100020"/></a>
-<a href="https://github.com/m7mds-dev"><img src="https://img.shields.io/badge/SOURCE-GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=100020"/></a>
+<img width="100%" alt="Mohamed" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050510,50:9D4EDD,100:00D9FF&text=MOHAMED&fontSize=90&fontColor=F5F7FF&stroke=00D9FF&strokeWidth=2&animation=twinkling&desc=DEVELOPER%20%7C%20DESIGNER%20%7C%20BOT%20DEVELOPER&descSize=18&descAlignY=73"/>
+
+<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe;Manager+at+AMRIX;Building+bots+and+web+experiences;Turning+ideas+into+reality"/>
+
+<br/>
+
+<a href="https://m7mds-dev.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1020"/></a>
+<a href="https://instagram.com/m7mds_dev"><img alt="Instagram" src="https://img.shields.io/badge/INSTAGRAM-9D4EDD?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B1020"/></a>
+<a href="https://amrix.org"><img alt="AMRIX" src="https://img.shields.io/badge/AMRIX-087CFF?style=for-the-badge&labelColor=0B1020"/></a>
 
 </div>
 
-## 01 / PROFILE IDENTITY
+## ⚡ 01 // ABOUT ME
 
 <table>
 <tr>
 <td width="60%">
 
-### Mohamed — Developer
+### Hi, I'm Mohamed 👋
 
-Egypt 🇪🇬
+I build digital experiences, automation systems and creative projects, where programming, design and technology meet.
 
-I build digital experiences, automation systems and creative projects.
-
-My interests combine programming, design and technology.
-
-**Current focus**
-- Web Development
-- WhatsApp & Discord Bots
-- Automation Systems
-- Creative Digital Design
+- 🚀 Manager at **AMRIX**
+- 🌐 Web development
+- 🤖 WhatsApp and Discord bots
+- 🎨 Creative design and visual editing
+- 📍 Egypt
 
 </td>
 <td width="40%" align="center">
 
-<img width="160" src="https://skillicons.dev/icons?i=js,nodejs,python&theme=dark"/>
+<img alt="JavaScript, Node.js, Python" src="https://skillicons.dev/icons?i=js,nodejs,python&theme=dark"/>
 
-### DIGITAL CREATOR
+<br/><br/>
 
 `STATUS: BUILDING`
 
@@ -51,38 +43,31 @@ My interests combine programming, design and technology.
 </tr>
 </table>
 
-## 02 / TECH MATRIX
+## 🛠️ 02 // TECH ARSENAL
 
 <div align="center">
 
-| DEVELOPMENT | AUTOMATION | DESIGN |
-|:---:|:---:|:---:|
-| HTML | Node.js | Canva |
-| CSS | Discord.js | CapCut |
-| JavaScript | WhatsApp Web.js | Creative Design |
-| Python | Automation | Visual Editing |
+<img alt="HTML, CSS, JavaScript, Python, Node.js, Discord.js" src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,discordjs&theme=dark"/>
+
+<br/>
+
+<sub>WhatsApp Web.js • Canva • CapCut</sub>
 
 </div>
 
-## 03 / SELECTED WORKS
+## 🚀 03 // FEATURED PROJECTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AMRIX BOT
-
-**WhatsApp Automation**
-
+### 🤖 AMRIX WhatsApp Bot
 Group management, automated replies and useful commands.
 
 </td>
 <td width="50%" valign="top">
 
-### 🎧 AMRIX MUSIC
-
-**Music Experience**
-
+### 🎧 AMRIX Music
 A music player project with a modern interface.
 
 </td>
@@ -90,71 +75,49 @@ A music player project with a modern interface.
 <tr>
 <td width="50%" valign="top">
 
-### 🖥️ AMRIX DASHBOARD
-
-**Admin Interface**
-
-A dashboard project for managing digital services.
+### 🖥️ AMRIX Dashboard
+A dashboard for managing digital services.
 
 </td>
 <td width="50%" valign="top">
 
-### 🏡 SMART HOME ECO
-
-**Web Experience**
-
+### 🏡 Smart Home Eco
 A smart home website project.
 
-<a href="https://eco-system-ten.vercel.app/">OPEN LIVE PROJECT ↗</a>
+<a href="https://eco-system-ten.vercel.app/"><b>OPEN LIVE PROJECT ↗</b></a>
 
 </td>
 </tr>
 </table>
 
-## 04 / GITHUB COMMAND CENTER
+## 📊 04 // GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=m7mds-dev&theme=github_dark"/>
+<img width="100%" alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=m7mds-dev&theme=tokyonight"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=m7mds-dev&theme=github_dark"/>
+<img width="49%" alt="Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=m7mds-dev&theme=tokyonight"/>
+<img width="49%" alt="Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=m7mds-dev&theme=tokyonight"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=m7mds-dev&theme=github_dark"/>
+<img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=m7mds-dev&bg_color=050510&color=00D9FF&line=9D4EDD&point=F5F7FF&area=true&hide_border=true"/>
 
 </div>
 
-## 05 / TERMINAL
+## 🧬 05 // CURRENTLY BUILDING
 
-```bash
-$ whoami
-Mohamed
-
-$ team
-AMRIX
-
-$ mission
-Build something extraordinary.
-
-$ status
-Always learning. Always building.
+```yaml
+status: building
+focus:
+  - Web development
+  - WhatsApp and Discord bots
+  - Automation systems
+team: AMRIX
 ```
-
-## 06 / NETWORK
 
 <div align="center">
 
-<a href="https://m7mds-dev.vercel.app/"><img src="https://img.shields.io/badge/PERSONAL_WEBSITE-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:00D9FF,50:9D4EDD,100:050510&section=footer&text=AMRIX&fontSize=42&fontColor=F5F7FF&fontAlignY=70"/>
 
-<a href="https://instagram.com/m7mds_dev"><img src="https://img.shields.io/badge/INSTAGRAM-C026D3?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-
-<a href="https://github.com/m7mds-dev"><img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/></a>
-
-<br/><br/>
-
-**NO LIMITS. JUST POSSIBILITIES.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00D9FF,50:24105A,100:080014&section=footer"/>
-
-**AMRIX — BUILD • INNOVATE • GROW**
+**BUILD • INNOVATE • GROW**
 
 </div>
